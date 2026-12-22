@@ -17,6 +17,9 @@
 
 <h1 align="center">Server Setup Assistant</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Script de Ubuntu para la configuración de nuevas instancias de servidor Soul 23.
 </p>
